@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ProgrammingAssignment_4B/1.0.0": {
+        "runtime": {
+          "ProgrammingAssignment_4B.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProgrammingAssignment_4B/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

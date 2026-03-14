@@ -1,0 +1,16 @@
+Gross-pay salary report
+
+Employee Type       Employee #     First Name     Last Name        Weekly Pay
+-----------------------------------------------------------------------------
+Salary Worker       123            Martha         Perez               1092.03
+Hourly Worker       435            Joe            Smith                623.48
+Commission Worker   356            Anthony        Mendez              2439.43
+Piece Worker        452            Jimmy          James                424.53
+Hourly Worker       217            Fernando       Roman                470.05
+Piece Worker        765            Monica         Ramos               1711.47
+Salary Worker       862            Oscar          McFly               1504.72
+Hourly Worker       923            Jennifer       Acosta               573.32
+Commission Worker   442            Randy          Moreno              1835.05
+Salary Worker       213            Margaret       Philips             1546.65
+Piece Worker        324            Alma           Montes              2500.00
+Commission Worker   884            Marco          Duarte              1839.50
